@@ -1,4 +1,4 @@
-
+![alt](url)
 **1-Running Program (Alt + 3)**
 
 Run the Time Capture.exe file.
